@@ -193,20 +193,20 @@ README-dəki bu bloku yeniləyir:
 
 ### 📊 Gedişat (avtomatik yenilənir)
 
-![Progress](https://img.shields.io/badge/Gün_54%2F180-0%25-green?style=flat-square)
+![Progress](https://img.shields.io/badge/Gün_56%2F180-0%25-green?style=flat-square)
 
-**Gün 54/180 · 0% tamamlandı · 0 günlük streak**
+**Gün 56/180 · 0% tamamlandı · 0 günlük streak**
 
 `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
 | Göstərici | Dəyər |
 | --- | --- |
-| Bugünkü mövzu | Gün 54 — EDA: metodologiya və data təmizləmə |
+| Bugünkü mövzu | Gün 56 — Həftə 8 təkrarı: Vizualizasiya və EDA |
 | Tamamlanmış gün | 0 (keçilmiş: 0) |
 | Tamamlanmış element | 0 / 1985 |
 | Ümumi öyrənmə vaxtı | 0 saat |
 | Başlanğıc tarixi | 2026-10-08 |
-| Son yenilənmə | 2026-11-30 |
+| Son yenilənmə | 2026-12-02 |
 
 #### Faza gedişatı
 
