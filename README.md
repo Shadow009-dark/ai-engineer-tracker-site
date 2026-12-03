@@ -193,20 +193,20 @@ README-dəki bu bloku yeniləyir:
 
 ### 📊 Gedişat (avtomatik yenilənir)
 
-![Progress](https://img.shields.io/badge/Gün_56%2F180-0%25-green?style=flat-square)
+![Progress](https://img.shields.io/badge/Gün_57%2F180-0%25-green?style=flat-square)
 
-**Gün 56/180 · 0% tamamlandı · 0 günlük streak**
+**Gün 57/180 · 0% tamamlandı · 0 günlük streak**
 
 `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
 | Göstərici | Dəyər |
 | --- | --- |
-| Bugünkü mövzu | Gün 56 — Həftə 8 təkrarı: Vizualizasiya və EDA |
+| Bugünkü mövzu | Gün 57 — SQL I: SELECT, WHERE, ORDER BY |
 | Tamamlanmış gün | 0 (keçilmiş: 0) |
 | Tamamlanmış element | 0 / 1985 |
 | Ümumi öyrənmə vaxtı | 0 saat |
 | Başlanğıc tarixi | 2026-10-08 |
-| Son yenilənmə | 2026-12-02 |
+| Son yenilənmə | 2026-12-03 |
 
 #### Faza gedişatı
 
