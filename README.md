@@ -193,20 +193,20 @@ README-dəki bu bloku yeniləyir:
 
 ### 📊 Gedişat (avtomatik yenilənir)
 
-![Progress](https://img.shields.io/badge/Gün_58%2F180-0%25-green?style=flat-square)
+![Progress](https://img.shields.io/badge/Gün_59%2F180-0%25-green?style=flat-square)
 
-**Gün 58/180 · 0% tamamlandı · 0 günlük streak**
+**Gün 59/180 · 0% tamamlandı · 0 günlük streak**
 
 `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
 | Göstərici | Dəyər |
 | --- | --- |
-| Bugünkü mövzu | Gün 58 — SQL II: JOIN, GROUP BY, subquery |
+| Bugünkü mövzu | Gün 59 — SQL III: CTE, window functions, index |
 | Tamamlanmış gün | 0 (keçilmiş: 0) |
 | Tamamlanmış element | 0 / 1985 |
 | Ümumi öyrənmə vaxtı | 0 saat |
 | Başlanğıc tarixi | 2026-10-08 |
-| Son yenilənmə | 2026-12-04 |
+| Son yenilənmə | 2026-12-05 |
 
 #### Faza gedişatı
 
