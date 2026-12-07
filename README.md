@@ -193,20 +193,20 @@ README-dəki bu bloku yeniləyir:
 
 ### 📊 Gedişat (avtomatik yenilənir)
 
-![Progress](https://img.shields.io/badge/Gün_60%2F180-0%25-green?style=flat-square)
+![Progress](https://img.shields.io/badge/Gün_61%2F180-0%25-green?style=flat-square)
 
-**Gün 60/180 · 0% tamamlandı · 0 günlük streak**
+**Gün 61/180 · 0% tamamlandı · 0 günlük streak**
 
 `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
 | Göstərici | Dəyər |
 | --- | --- |
-| Bugünkü mövzu | Gün 60 — SQL + Python birlikdə |
+| Bugünkü mövzu | Gün 61 — Kaggle-a başlanğıc və ilk notebook |
 | Tamamlanmış gün | 0 (keçilmiş: 0) |
 | Tamamlanmış element | 0 / 1985 |
 | Ümumi öyrənmə vaxtı | 0 saat |
 | Başlanğıc tarixi | 2026-10-08 |
-| Son yenilənmə | 2026-12-06 |
+| Son yenilənmə | 2026-12-07 |
 
 #### Faza gedişatı
 
