@@ -193,20 +193,20 @@ README-dəki bu bloku yeniləyir:
 
 ### 📊 Gedişat (avtomatik yenilənir)
 
-![Progress](https://img.shields.io/badge/Gün_64%2F180-0%25-green?style=flat-square)
+![Progress](https://img.shields.io/badge/Gün_65%2F180-0%25-green?style=flat-square)
 
-**Gün 64/180 · 0% tamamlandı · 0 günlük streak**
+**Gün 65/180 · 0% tamamlandı · 0 günlük streak**
 
 `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
 | Göstərici | Dəyər |
 | --- | --- |
-| Bugünkü mövzu | Gün 64 — ML nədir: anlayışlar və iş axını |
+| Bugünkü mövzu | Gün 65 — İlk model: KNN və scikit-learn API |
 | Tamamlanmış gün | 0 (keçilmiş: 0) |
 | Tamamlanmış element | 0 / 1985 |
 | Ümumi öyrənmə vaxtı | 0 saat |
 | Başlanğıc tarixi | 2026-10-08 |
-| Son yenilənmə | 2026-12-10 |
+| Son yenilənmə | 2026-12-11 |
 
 #### Faza gedişatı
 
