@@ -193,20 +193,20 @@ README-dəki bu bloku yeniləyir:
 
 ### 📊 Gedişat (avtomatik yenilənir)
 
-![Progress](https://img.shields.io/badge/Gün_71%2F180-0%25-green?style=flat-square)
+![Progress](https://img.shields.io/badge/Gün_72%2F180-0%25-green?style=flat-square)
 
-**Gün 71/180 · 0% tamamlandı · 0 günlük streak**
+**Gün 72/180 · 0% tamamlandı · 0 günlük streak**
 
 `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
 | Göstərici | Dəyər |
 | --- | --- |
-| Bugünkü mövzu | Gün 71 — Model qiymətləndirmə: metrikalar |
+| Bugünkü mövzu | Gün 72 — Cross-validation və bias-variance |
 | Tamamlanmış gün | 0 (keçilmiş: 0) |
 | Tamamlanmış element | 0 / 1985 |
 | Ümumi öyrənmə vaxtı | 0 saat |
 | Başlanğıc tarixi | 2026-10-08 |
-| Son yenilənmə | 2026-12-17 |
+| Son yenilənmə | 2026-12-18 |
 
 #### Faza gedişatı
 
