@@ -193,20 +193,20 @@ README-dəki bu bloku yeniləyir:
 
 ### 📊 Gedişat (avtomatik yenilənir)
 
-![Progress](https://img.shields.io/badge/Gün_78%2F180-0%25-green?style=flat-square)
+![Progress](https://img.shields.io/badge/Gün_79%2F180-0%25-green?style=flat-square)
 
-**Gün 78/180 · 0% tamamlandı · 0 günlük streak**
+**Gün 79/180 · 0% tamamlandı · 0 günlük streak**
 
 `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
 | Göstərici | Dəyər |
 | --- | --- |
-| Bugünkü mövzu | Gün 78 — Clustering: k-means, hierarchical, DBSCAN |
+| Bugünkü mövzu | Gün 79 — Ölçü azaltma və vizualizasiya: PCA, t-SNE, UMAP |
 | Tamamlanmış gün | 0 (keçilmiş: 0) |
 | Tamamlanmış element | 0 / 1985 |
 | Ümumi öyrənmə vaxtı | 0 saat |
 | Başlanğıc tarixi | 2026-10-08 |
-| Son yenilənmə | 2026-12-24 |
+| Son yenilənmə | 2026-12-25 |
 
 #### Faza gedişatı
 
