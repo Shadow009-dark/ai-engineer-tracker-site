@@ -193,20 +193,20 @@ README-dəki bu bloku yeniləyir:
 
 ### 📊 Gedişat (avtomatik yenilənir)
 
-![Progress](https://img.shields.io/badge/Gün_86%2F180-0%25-green?style=flat-square)
+![Progress](https://img.shields.io/badge/Gün_87%2F180-0%25-green?style=flat-square)
 
-**Gün 86/180 · 0% tamamlandı · 0 günlük streak**
+**Gün 87/180 · 0% tamamlandı · 0 günlük streak**
 
 `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
 | Göstərici | Dəyər |
 | --- | --- |
-| Bugünkü mövzu | Gün 86 — Backpropagation əl ilə + PyTorch tensorları |
+| Bugünkü mövzu | Gün 87 — PyTorch I: nn.Module, optim, ilk təlim dövrü |
 | Tamamlanmış gün | 0 (keçilmiş: 0) |
 | Tamamlanmış element | 0 / 1985 |
 | Ümumi öyrənmə vaxtı | 0 saat |
 | Başlanğıc tarixi | 2026-10-08 |
-| Son yenilənmə | 2027-01-01 |
+| Son yenilənmə | 2027-01-02 |
 
 #### Faza gedişatı
 
